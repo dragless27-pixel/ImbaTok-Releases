@@ -1,0 +1,28 @@
+{
+  "badges": [
+    {
+      "id": "dev",
+      "image": "builtin:dev",
+      "colour": "#10B981",
+      "title": "ImbaTok Developer",
+      "title_ru": "Разработчик ImbaTok",
+      "text": "Official developer of ImbaTok.",
+      "text_ru": "Официальный разработчик модификации ImbaTok.",
+      "button": "OK",
+      "users": []
+    },
+    {
+      "id": "supporter",
+      "image": "builtin:supporter",
+      "colour": "#F59E0B",
+      "title": "ImbaTok Supporter",
+      "title_ru": "Поддержал ImbaTok",
+      "text": "Thank you for supporting ImbaTok development!",
+      "text_ru": "Спасибо за поддержку разработки ImbaTok!",
+      "button": "OK",
+      "users": []
+    }
+  ],
+  "verdicts": {},
+  "popups": {}
+}
