@@ -1,0 +1,34 @@
+{
+  "plugins": [
+    {
+      "id": "imbatok.cleanfeed",
+      "name": "Clean Feed",
+      "version": "1.0",
+      "author": "ImbaTok",
+      "about": "Скрывает рекламные и спонсорские посты в ленте",
+      "url": "https://raw.githubusercontent.com/dragless27-pixel/ImbaTok-Releases/main/plugins/cleanfeed.mtp",
+      "sha256": "04cbbd8747e6491556548b652b88c4a4c40b26efdd159656dbd5095fe1b20175",
+      "size": 500
+    },
+    {
+      "id": "imbatok.hd_saver",
+      "name": "HD Video Saver",
+      "version": "1.0",
+      "author": "ImbaTok",
+      "about": "Скачивание видео в максимальном качестве без водяного знака",
+      "url": "https://raw.githubusercontent.com/dragless27-pixel/ImbaTok-Releases/main/plugins/hd_saver.mtp",
+      "sha256": "66772ee738af5abe46eafaae2611968a366220412114075a719932f2bf2ed8ea",
+      "size": 517
+    },
+    {
+      "id": "imbatok.aero_boost",
+      "name": "Frutiger Aero Boost",
+      "version": "1.0",
+      "author": "ImbaTok",
+      "about": "Усиливает глянцевые блики и прозрачность стекла в стиле 2000-х",
+      "url": "https://raw.githubusercontent.com/dragless27-pixel/ImbaTok-Releases/main/plugins/aero_boost.mtp",
+      "sha256": "7b5e61cb479443878123d753dbf4565702ab1a4f9e26db6eb8faedd41f3f2824",
+      "size": 522
+    }
+  ]
+}
