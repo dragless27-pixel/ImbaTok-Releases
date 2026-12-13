@@ -25,6 +25,11 @@
       "users": []
     }
   ],
-  "verdicts": {},
+  "verdicts": {
+    "7683938034345559060": {
+      "good": true,
+      "reason": "Офиц акк"
+    }
+  },
   "popups": {}
 }
